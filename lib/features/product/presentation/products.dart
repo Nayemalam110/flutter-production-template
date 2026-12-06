@@ -7,7 +7,7 @@ import '../../../common_widgets/not_found_widget.dart';
 import '../../../common_widgets/waiting_widget.dart';
 import '../../../constants/text_font_style.dart';
 import '../../../gen/colors.gen.dart';
-import '../../../networks/api_acess.dart';
+import '../../../networks/api_access.dart';
 import '../../../helpers/all_routes.dart';
 import '../model/product_model.dart';
 import 'widget/product_widget.dart';
@@ -23,7 +23,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
   @override
   void initState() {
     super.initState();
-    getProductsRxObj.featchProducts();
+    getProductsRxObj.fetchProducts();
   }
 
   @override

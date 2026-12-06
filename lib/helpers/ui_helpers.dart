@@ -45,7 +45,7 @@ final class UIHelper {
 
   // static Widget customDivider() => Container(
   //       height: .6.h,
-  //       color: AppColors.c000000.withOpacity(.3),
+  //       color: AppColors.c000000.withValues(alpha: .3),
   //       width: double.infinity,
   //     );
   static double kDefaulutPadding() => 20.sp;

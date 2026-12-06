@@ -7,7 +7,7 @@ import '../../../common_widgets/custom_button.dart';
 import '../../../common_widgets/custom_rich_text_button.dart';
 import '../../../common_widgets/custom_text_button.dart';
 import '../../../common_widgets/custom_textform_field.dart';
-import '../../../networks/api_acess.dart';
+import '../../../networks/api_access.dart';
 import '/constants/text_font_style.dart';
 import '/constants/validator.dart';
 import '/gen/colors.gen.dart';

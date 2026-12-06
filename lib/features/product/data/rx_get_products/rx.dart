@@ -1,5 +1,5 @@
 import 'package:rxdart/rxdart.dart';
-import '../../../../helpers/error_message_Handler.dart';
+import '../../../../helpers/error_message_handler.dart';
 import '../../../../networks/rx_base.dart';
 import 'api.dart';
 
@@ -10,7 +10,7 @@ final class GetProductsRx extends RxResponseInt {
 
   ValueStream get fileData => dataFetcher.stream;
 
-  Future<bool> featchProducts({int pageNum = 1, int perPage = 100}) async {
+  Future<bool> fetchProducts({int pageNum = 1, int perPage = 100}) async {
     try {
       Map data = await api.getProductsData(pageNum: pageNum, perPage: perPage);
       return await handleSuccessWithReturn(data);

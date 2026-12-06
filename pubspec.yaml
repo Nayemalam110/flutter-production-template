@@ -1,5 +1,5 @@
 name: template_flutter
-description: "A new Flutter project."
+description: "Production Flutter boilerplate using RxDart (BehaviorSubject/StreamBuilder), DioSingleton, GetIt DI, GetStorage, ScreenUtil, and feature-first rx_* vertical slices."
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 

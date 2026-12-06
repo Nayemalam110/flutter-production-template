@@ -9,7 +9,7 @@ import '../../../common_widgets/waiting_widget.dart';
 import '../../../constants/text_font_style.dart';
 import '../../../gen/colors.gen.dart';
 import '../../../helpers/ui_helpers.dart';
-import '../../../networks/api_acess.dart';
+import '../../../networks/api_access.dart';
 import '../model/product_model.dart';
 
 class ProductsScreen extends StatefulWidget {
@@ -51,7 +51,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
   }
 
   void _loadProducts(int page) {
-    getProductsRxObj.featchProducts(pageNum: page);
+    getProductsRxObj.fetchProducts(pageNum: page);
   }
 
   void _loadMoreProducts() {
@@ -118,7 +118,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
                   );
                 }
               } catch (e) {
-                print('Error parsing response: $e');
+                debugPrint('Error parsing response: $e');
                 return const NoDataWidget(
                   title: 'Data Error',
                   subtitle: 'Failed to parse products data',
@@ -233,7 +233,7 @@ class _ProductsScreenState extends State<ProductsScreen> {
         borderRadius: BorderRadius.circular(12.r),
         boxShadow: [
           BoxShadow(
-            color: AppColors.c000000.withOpacity(0.1),
+            color: AppColors.c000000.withValues(alpha: 0.1),
             blurRadius: 8.r,
             offset: Offset(0, 2.h),
           ),

@@ -9,10 +9,10 @@ import '../../../constants/text_font_style.dart';
 import '../../../features/product/presentation/widget/build_product_images.dart';
 import '../../../gen/colors.gen.dart';
 import '../../../helpers/ui_helpers.dart';
-import '../../../networks/api_acess.dart';
+import '../../../networks/api_access.dart';
 import '../model/products_details_model.dart';
 import 'widget/addtional_info.dart';
-import 'widget/poduct_details_widget.dart';
+import 'widget/product_details_widget.dart';
 import 'widget/product_description.dart';
 
 class ProductDetailsScreen extends StatefulWidget {
@@ -112,12 +112,12 @@ class _ProductDetailsScreenState extends State<ProductDetailsScreen> {
       padding: EdgeInsets.all(16.w),
       decoration: BoxDecoration(
         color: AppColors.cFFFFFF,
-        border: Border(
+        border: const Border(
           top: BorderSide(color: AppColors.cE8E8E8),
         ),
         boxShadow: [
           BoxShadow(
-            color: AppColors.c000000.withOpacity(0.1),
+            color: AppColors.c000000.withValues(alpha: 0.1),
             blurRadius: 8.r,
             offset: Offset(0, -2.h),
           ),

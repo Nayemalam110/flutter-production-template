@@ -2,7 +2,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../common_widgets/custom_toast.dart';
-import '../../../helpers/url_lunch.dart';
+import '../../../helpers/url_launcher_helper.dart';
 import '../../../common_widgets/custom_button.dart';
 import '../../../common_widgets/custom_rich_text_button.dart';
 import '../../../common_widgets/custom_textform_field.dart';

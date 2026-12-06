@@ -8,7 +8,7 @@ import '../../../common_widgets/waiting_widget.dart';
 import '../../../constants/text_font_style.dart';
 import '../../../gen/colors.gen.dart';
 import '../../../helpers/ui_helpers.dart';
-import '../../../networks/api_acess.dart';
+import '../../../networks/api_access.dart';
 import '../model/user_model.dart';
 
 class ProfileScreen extends StatefulWidget {
@@ -94,7 +94,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         borderRadius: BorderRadius.circular(12.r),
         boxShadow: [
           BoxShadow(
-            color: AppColors.c000000.withOpacity(0.1),
+            color: AppColors.c000000.withValues(alpha: 0.1),
             blurRadius: 8.r,
             offset: Offset(0, 2.h),
           ),
@@ -147,7 +147,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
         borderRadius: BorderRadius.circular(12.r),
         boxShadow: [
           BoxShadow(
-            color: AppColors.c000000.withOpacity(0.1),
+            color: AppColors.c000000.withValues(alpha: 0.1),
             blurRadius: 8.r,
             offset: Offset(0, 2.h),
           ),

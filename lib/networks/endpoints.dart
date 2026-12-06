@@ -1,5 +1,8 @@
 // ignore_for_file: constant_identifier_names
-const String url = "https://api.zhndev.site/wp-json/foodflow/v1";
+const String url = String.fromEnvironment(
+  "API_BASE_URL",
+  defaultValue: "https://api.zhndev.site/wp-json/foodflow/v1",
+);
 
 final class NetworkConstants {
   NetworkConstants._();
